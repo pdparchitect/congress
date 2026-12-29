@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Congress</title><link rel="stylesheet" href="styles.css"></head><body data-view="">
+<header id="bar"><nav><button data-view="live">Live</button><button data-view="plan">Programme</button><button data-view="talks">Talks</button></nav><form id="search"><input id="q" type="search" placeholder="Search talks" autocomplete="off" aria-label="Search talks"></form></header>
+
+<main id="live" hidden>
+ <div id="poster"></div><video id="lv" playsinline></video><div class="shade"></div>
+ <div id="lmsg" hidden></div>
+ <div id="card"><p id="hall"></p><h1 id="lt">&nbsp;</h1><p id="ls"></p><div id="prog"><i></i></div><p id="lw"></p><p id="ln"></p>
+  <div class="row"><button class="main" id="sound">Turn sound on</button><button id="edge" hidden>Back to live</button><button id="ldet">About this talk</button><select id="lang" aria-label="Language" hidden></select><div id="lvol" class="vol" role="slider" tabindex="0" aria-label="Volume" aria-valuemin="0" aria-valuemax="100"><i></i><b></b></div><button id="lpip">Mini player</button><button id="lfs">Full screen</button></div></div>
+ <div id="halls" role="tablist" aria-label="Halls"></div>
+</main>
+
+<main id="plan" class="page" hidden><div class="head"><div class="chips" id="days"></div><div class="chips" id="which"></div></div><p id="zone" class="dim"></p><div id="slots"></div></main>
+
+<main id="talks" class="page" hidden></main>
+
+<div id="sheet" hidden><div class="panel" role="dialog" aria-modal="true"></div></div>
+
+<div id="player" hidden><video id="v" playsinline></video><div id="msg" hidden></div>
+ <div id="top"><button id="close">Close</button><span id="pt"></span></div>
+ <div id="ctl"><div id="scrub" role="slider" tabindex="0" aria-label="Position"><div id="buf"></div><div id="done"></div><div id="tip" hidden><div class="still"></div><span></span></div></div>
+ <div class="row"><button id="pp">Pause</button><button id="back">−10s</button><button id="fwd">+30s</button><span id="time"></span><span class="gap"></span><select id="speed" aria-label="Speed"><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="1.75">1.75×</option><option value="2">2×</option></select><select id="plang" aria-label="Language"></select><select id="subs" aria-label="Subtitles"></select><select id="qual" aria-label="Quality"></select><button id="pstar">Keep</button><button id="pdet">About</button><div id="pvol" class="vol" role="slider" tabindex="0" aria-label="Volume" aria-valuemin="0" aria-valuemax="100"><i></i><b></b></div><button id="pip">Mini player</button><button id="fs">Full screen</button></div></div>
+</div>
+<div id="pipbar" hidden><span>Playing in the mini player</span><button id="pback">Bring back</button><button id="pstop">Stop</button></div>
+<div id="toast" role="status" hidden></div>
+<script src="data.js"></script><script src="app.js"></script></body></html>

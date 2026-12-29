@@ -1,0 +1,105 @@
+{
+  "backgroundColor" : "#0d0c0b",
+  "category" : "media",
+  "color" : "#e8a23d",
+  "controls" : {
+    "buttons" : [
+      {
+        "key" : "enter",
+        "label" : "Choose"
+      },
+      {
+        "key" : "escape",
+        "label" : "Back"
+      },
+      {
+        "key" : "space",
+        "label" : "Play, sound"
+      },
+      {
+        "key" : "s",
+        "label" : "Star"
+      },
+      {
+        "key" : "q",
+        "label" : "Last tab"
+      },
+      {
+        "key" : "e",
+        "label" : "Next tab"
+      }
+    ],
+    "menu" : "i",
+    "pads" : [
+      {
+        "down" : "down",
+        "left" : "left",
+        "right" : "right",
+        "up" : "up"
+      }
+    ]
+  },
+  "display" : "standalone",
+  "entry" : "index.html",
+  "layout" : "adaptive",
+  "menus" : [
+    {
+      "items" : [
+        {
+          "id" : "live",
+          "key" : "cmd+option+1",
+          "title" : "Live"
+        },
+        {
+          "id" : "plan",
+          "key" : "cmd+option+2",
+          "title" : "Programme"
+        },
+        {
+          "id" : "talks",
+          "key" : "cmd+option+3",
+          "title" : "Talks"
+        },
+        "-",
+        {
+          "id" : "next",
+          "key" : "cmd+right",
+          "title" : "Next Hall"
+        },
+        {
+          "id" : "prev",
+          "key" : "cmd+left",
+          "title" : "Previous Hall"
+        },
+        {
+          "checked" : false,
+          "id" : "sound",
+          "key" : "cmd+shift+m",
+          "title" : "Sound"
+        },
+        "-",
+        {
+          "id" : "about",
+          "title" : "Where This Comes From"
+        }
+      ],
+      "title" : "Watch"
+    }
+  ],
+  "runs" : "device",
+  "runtime" : "html",
+  "summary" : "Chaos Communication Congress on your screen. Flick between the halls live, plan your days, and catch up on talks from this year and every Congress since 2000. An unofficial player for the Chaos Computer Club's open recordings.",
+  "symbol" : "person.wave.2.fill",
+  "theme" : "dark",
+  "title" : "Congress",
+  "version" : 1,
+  "window" : {
+    "close" : "hide",
+    "height" : 780,
+    "minHeight" : 520,
+    "minWidth" : 380,
+    "rememberFrame" : true,
+    "titlebar" : "tall",
+    "width" : 1200
+  }
+}
