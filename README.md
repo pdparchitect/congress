@@ -1,4 +1,4 @@
-<!-- noodlet-top icon:4f119d0fbe74 picture:71b2a29fbec9 card:9b5e61afc151 words:e4f4442cbaec Noodle Applet writes this part -->
+<!-- noodlet-top icon:1ade90316eaf picture:7291a8cf3fa5 card:5985a76c8002 words:ef2551aba5fd Noodle Applet writes this part -->
 <p align="center"><img src=".github/icon.png" width="104" alt=""></p>
 <h1 align="center">Congress</h1>
 <p align="center">Chaos Communication Congress on your screen. Flick between the halls live, plan your days, and catch up on talks from this year and every Congress since 2000. An unofficial player for the Chaos Computer Club's&nbsp;open&nbsp;recordings.</p>
@@ -8,9 +8,9 @@
 
 ## What It Does
 
-Congress is the Chaos Communication Congress on your screen. While it's on, it opens on a hall where someone is talking. Flick left and right through the halls like channels, and pick the interpreters if you'd rather not listen in German.
+Congress is the Chaos Communication Congress on your screen. While it's on, it opens on a hall where someone is talking. Step back and you're outside all the halls at once, each one a lit doorway with whatever is happening inside. Listen at one, walk in, or flick straight from hall to hall like channels. Many talks have interpreters you can switch to.
 
-The programme shows every talk in your own time. Star the ones you want, see which clash, and get a nudge inside the app just before they start. When a talk is over, its recording appears in the same place as soon as it's out.
+The programme lays the day out hall by hall in your own time, with a line for now. Star the ones you want, see which clash, and get a nudge inside the app just before they start. When a talk is over, its recording appears in the same place as soon as it's out.
 
 The rest of the year it's a library: every Congress since 2000, with search, and it remembers where you stopped.
 
@@ -26,7 +26,7 @@ This is an unofficial player, made by a fan and not by the Chaos Computer Club. 
 | --- | --- |
 | <kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd> | Directions |
 | <kbd>Enter</kbd> | Choose |
-| <kbd>Esc</kbd> | Back |
+| <kbd>Esc</kbd> | Back, halls |
 | <kbd>Space</kbd> | Play, sound |
 | <kbd>S</kbd> | Star |
 | <kbd>Q</kbd> | Last tab |
